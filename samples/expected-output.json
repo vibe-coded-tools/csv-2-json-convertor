@@ -1,0 +1,50 @@
+[
+  {
+    "employeeId": 1,
+    "firstName": "Ada",
+    "lastName": "Lovelace",
+    "emailAddress": "ada@example.com",
+    "httpStatusCode": 200,
+    "hireDate": "2021-03-01",
+    "annualSalary": 142500.5,
+    "isManager": true,
+    "zipCode": "02142",
+    "notes": "Writes notes, with commas"
+  },
+  {
+    "employeeId": 2,
+    "firstName": "Grace",
+    "lastName": "Hopper",
+    "emailAddress": "grace@example.com",
+    "httpStatusCode": 404,
+    "hireDate": "2019-11-14",
+    "annualSalary": 131000,
+    "isManager": false,
+    "zipCode": "07030",
+    "notes": null
+  },
+  {
+    "employeeId": 3,
+    "firstName": "Alan",
+    "lastName": "Turing",
+    "emailAddress": "alan@example.com",
+    "httpStatusCode": 200,
+    "hireDate": "2022-06-23",
+    "annualSalary": 118750.75,
+    "isManager": false,
+    "zipCode": "01234",
+    "notes": "Said \"hello\" once"
+  },
+  {
+    "employeeId": 4,
+    "firstName": "Katherine",
+    "lastName": "Johnson",
+    "emailAddress": "katherine@example.com",
+    "httpStatusCode": 500,
+    "hireDate": "2018-01-08",
+    "annualSalary": 0,
+    "isManager": true,
+    "zipCode": 23666,
+    "notes": null
+  }
+]

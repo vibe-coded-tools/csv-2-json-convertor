@@ -1,0 +1,5 @@
+employee_id,First Name,LAST NAME,emailAddress,HTTPStatusCode,hire_date,annual salary,is_manager,zip_code,notes
+1,Ada,Lovelace,ada@example.com,200,2021-03-01,142500.50,true,02142,"Writes notes, with commas"
+2,Grace,Hopper,grace@example.com,404,2019-11-14,131000,false,07030,
+3,Alan,Turing,alan@example.com,200,2022-06-23,118750.75,FALSE,01234,"Said ""hello"" once"
+4,Katherine,Johnson,katherine@example.com,500,2018-01-08,0,true,23666,NULL

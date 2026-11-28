@@ -1,0 +1,5 @@
+#!/bin/sh
+# Run the tool without installing it. Symlink this onto your PATH.
+set -eu
+here=$(cd "$(dirname "$0")/.." && pwd)
+PYTHONPATH="$here${PYTHONPATH:+:$PYTHONPATH}" exec python3 -m csv2json "$@"

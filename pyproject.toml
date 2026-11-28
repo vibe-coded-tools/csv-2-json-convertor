@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "csv-2-json-convertor"
+version = "0.1.0"
+description = "Convert CSV data to JSON with camelCase keys"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["csv", "json", "camelcase", "converter", "tsv"]
+classifiers = [
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Topic :: Text Processing :: General",
+]
+# Standard library only, by design.
+dependencies = []
+
+[project.scripts]
+csv-2-json-convertor = "csv2json.cli:main"
+
+[tool.setuptools]
+packages = ["csv2json"]
